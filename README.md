@@ -70,16 +70,6 @@ pip install -r requirements.txt
 python main.py
 ```
 
-## ZIP Submission
-
-From the repository root, package the Windows folder only:
-
-```powershell
-Get-ChildItem -Path .\windows_clone -Recurse -Directory -Filter __pycache__ | Remove-Item -Recurse -Force
-if (Test-Path .\vocalflow-windows-clone.zip) { Remove-Item .\vocalflow-windows-clone.zip -Force }
-Compress-Archive -Path .\windows_clone -DestinationPath .\vocalflow-windows-clone.zip
-```
-
 ## Notes
 
 - Keep the app window open while using the hotkey.
