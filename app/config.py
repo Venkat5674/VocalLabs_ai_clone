@@ -2,7 +2,7 @@ from dataclasses import dataclass
 
 # Assignment requirement: Deepgram key is intentionally hardcoded in config.
 # Replace this with your test key before running.
-DEEPGRAM_API_KEY = "946d677b104bcf03040fc14af5bed9f25451a6fa"
+DEEPGRAM_API_KEY = ""
 
 DEFAULT_DEEPGRAM_MODEL = "nova-3-general"
 DEFAULT_DEEPGRAM_LANGUAGE = "en-US"
